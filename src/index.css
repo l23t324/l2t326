@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+:root {
+  background-color: #1a1a1a;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  /* Removed h-screen and overflow-hidden to support mobile rotation */
+  min-height: 100vh;
+  overflow-x: hidden; 
+}
